@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Flow Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/app.css" />
+</head>
+<body>
+  <div class="shell">
+    <aside class="nav">
+      <div class="brand"><span class="brand-mark">▶</span> Flow Studio</div>
+      <a href="#dashboard" data-nav="dashboard">Dashboard</a>
+      <a href="#plan" data-nav="plan">Plan</a>
+      <a href="#studio" data-nav="studio">Studio</a>
+      <a href="#settings" data-nav="settings">Login</a>
+      <div class="nav-foot" id="navConn"></div>
+    </aside>
+    <main id="view"></main>
+  </div>
+  <div id="toast" class="toast" hidden></div>
+  <div id="tip" class="tip" hidden></div>
+  <script src="/app.js"></script>
+  <script src="/plan.js"></script>
+</body>
+</html>

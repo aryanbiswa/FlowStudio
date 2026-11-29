@@ -1,0 +1,4 @@
+{
+  "rewrites": [{ "source": "/m/:key", "destination": "/api/m?key=:key" }],
+  "headers": [{ "source": "/(.*)", "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow" }, { "key": "Referrer-Policy", "value": "no-referrer" }] }]
+}

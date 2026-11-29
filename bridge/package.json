@@ -1,0 +1,8 @@
+{
+  "name": "bykhh-bridge",
+  "private": true,
+  "description": "Muse bridge for Flow Studio: a private page Muse can read and send work through.",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "dependencies": { "@vercel/blob": "^2.8.2" }
+}
